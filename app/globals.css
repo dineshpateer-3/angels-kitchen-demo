@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --paper: #100b08;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 16% 8%, rgba(183, 55, 75, 0.2), transparent 26rem),
+    radial-gradient(circle at 86% 18%, rgba(244, 199, 108, 0.16), transparent 24rem),
+    linear-gradient(180deg, #100b08 0%, #1b120e 42%, #100b08 100%);
+  color: #fff8ef;
+}
+
+::selection {
+  background: #b7374b;
+  color: #fff8ef;
+}
+
+.section-pad {
+  padding: 5rem 1.25rem;
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 248, 239, 0.12);
+  background: rgba(255, 248, 239, 0.06);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(18px);
+}
+
+.site-light {
+  background:
+    radial-gradient(circle at 16% 8%, rgba(183, 55, 75, 0.12), transparent 26rem),
+    radial-gradient(circle at 86% 18%, rgba(244, 199, 108, 0.2), transparent 24rem),
+    linear-gradient(180deg, #fff8ef 0%, #fffdf9 42%, #fff8ef 100%);
+  color: #2f2019;
+}
+
+.site-light [class*="bg-[#100b08]"],
+.site-light [class*="bg-[#160f0b]"],
+.site-light [class*="bg-[#180f0b]"],
+.site-light [class*="bg-[#1b120e]"],
+.site-light [class*="bg-[#211510]"] {
+  background-color: #fff8ef !important;
+}
+
+.site-light section:not(.hero-section) [class*="text-cream"],
+.site-light footer [class*="text-cream"] {
+  color: #2f2019 !important;
+}
+
+.site-light section:not(.hero-section) [class*="text-cream/"],
+.site-light footer [class*="text-cream/"] {
+  color: rgba(47, 32, 25, 0.68) !important;
+}
+
+.site-light section:not(.hero-section) [class*="border-cream"],
+.site-light footer [class*="border-cream"] {
+  border-color: rgba(47, 32, 25, 0.13) !important;
+}
+
+.site-light section:not(.hero-section) [class*="bg-cream"],
+.site-light footer [class*="bg-cream"] {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.site-light section:not(.hero-section) [class*="bg-black/"],
+.site-light footer [class*="bg-black/"] {
+  background-color: rgba(255, 255, 255, 0.66) !important;
+}
+
+.site-light .glass-card {
+  border-color: rgba(47, 32, 25, 0.14);
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: 0 24px 70px rgba(47, 32, 25, 0.13);
+}
+
+.site-light footer {
+  background: #2f2019 !important;
+}
+
+.site-light footer [class*="text-cream"] {
+  color: rgba(255, 248, 239, 0.78) !important;
+}
+
+.site-light footer .font-display {
+  color: #fff8ef !important;
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding: 7rem 2rem;
+  }
+}
+
+.container-max {
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+.focus-ring {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.focus-ring:focus-visible {
+  outline-color: #b7374b;
+}
